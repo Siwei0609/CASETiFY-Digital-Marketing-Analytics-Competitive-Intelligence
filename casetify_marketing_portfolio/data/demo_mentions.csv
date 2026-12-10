@@ -1,0 +1,25 @@
+brand,period,channel,mentions
+Brand A,2025 H1,Video,300
+Brand A,2025 H1,Weibo,300
+Brand A,2025 H1,News,250
+Brand A,2025 H1,WeChat,150
+Brand A,2026 H1,Video,480
+Brand A,2026 H1,Weibo,310
+Brand A,2026 H1,News,240
+Brand A,2026 H1,WeChat,170
+Brand B,2025 H1,Video,180
+Brand B,2025 H1,Weibo,240
+Brand B,2025 H1,News,190
+Brand B,2025 H1,WeChat,90
+Brand B,2026 H1,Video,220
+Brand B,2026 H1,Weibo,250
+Brand B,2026 H1,News,180
+Brand B,2026 H1,WeChat,100
+Brand C,2025 H1,Video,120
+Brand C,2025 H1,Weibo,160
+Brand C,2025 H1,News,140
+Brand C,2025 H1,WeChat,80
+Brand C,2026 H1,Video,160
+Brand C,2026 H1,Weibo,180
+Brand C,2026 H1,News,150
+Brand C,2026 H1,WeChat,90

@@ -1,0 +1,8 @@
+GITHUB REPOSITORY: digital-brand-intelligence-demo
+DESCRIPTION: A Python marketing analytics portfolio demo using synthetic data to benchmark brand visibility, year-over-year growth, share of voice, channel mix and growth contribution. Inspired by consumer accessory media monitoring; no confidential client data included.
+
+LINKEDIN PROJECT TITLE: Digital Brand Intelligence | Marketing Analytics Portfolio
+DESCRIPTION: Developed a reproducible Python portfolio demonstration inspired by my media monitoring experience. Using synthetic data, the project explores competitive benchmarking, year-over-year growth, share of voice, channel mix and growth contribution through Pandas and Matplotlib. The findings are illustrative and do not represent actual brand performance.
+SKILLS: Python, Pandas, Marketing Analytics, Data Visualization, Competitive Analysis
+FEATURED TITLE: Marketing Analytics Portfolio | Digital Brand Intelligence
+LINK: Add your GitHub repository URL after upload.
